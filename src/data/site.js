@@ -414,7 +414,7 @@ export const services = {
       id: 'portrait',
       name: '人像写真',
       tagline: '半日 · 单人 / 双人',
-      price: '¥2880',
+      price: '¥1288',
       priceNote: '起 · 2 小时',
       lead: '适合个人形象、情侣纪念、毕业与家庭合影。',
       features: [
@@ -428,7 +428,7 @@ export const services = {
       id: 'wedding',
       name: '婚礼纪实',
       tagline: '全天 · 双机位',
-      price: '¥8800',
+      price: '¥1880',
       priceNote: '起 · 10 小时',
       lead: '从化妆到晚宴，完整一天不摆拍、不打断流程。',
       features: [
@@ -444,7 +444,7 @@ export const services = {
       id: 'commercial',
       name: '商业影像',
       tagline: '按项目 · 含场地方案',
-      price: '¥6000',
+      price: '¥1600',
       priceNote: '起 / 天',
       lead: '品牌视觉、产品、空间与团队形象。',
       features: [
