@@ -117,8 +117,8 @@ const enSeries = {
     {
       ...zhSeries.items[1],
       title: 'Portrait sessions',
-      desc: 'One person at a time. A couple of hours to take the fear of the camera apart, and keep the frame you recognise as yourself.',
-      meta: 'Half or full day · natural light · 20–40 retouched frames',
+      desc: 'One person at a time. A whole day to take the fear of the camera apart, and keep the frame you recognise as yourself.',
+      meta: 'Full day · natural light · 15 retouched frames',
       alt: 'Portrait of a woman in soft window light',
     },
     {
@@ -223,11 +223,11 @@ const enServices = {
     {
       ...zhServices.items[0],
       name: 'Portrait Session',
-      tagline: 'Half day · one or two people',
-      priceNote: 'from · 2 hours',
+      tagline: 'Full day · one or two people',
+      priceNote: 'from / day',
       lead: 'For personal branding, couples, graduation, and family portraits.',
       features: [
-        '2 hours of shooting, 1–2 locations',
+        'Full-day shooting, unlimited locations',
         '15 retouched images',
         'One pre-shoot call to plan style and wardrobe',
         'High-resolution files delivered in 7 business days',
