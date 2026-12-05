@@ -230,6 +230,8 @@ export const works = {
     { src: '/images/dome/dome-41.webp', alt: 'LINSHEN.STUDIO 摄影作品 · 穹顶 41' },
     { src: '/images/dome/dome-42.webp', alt: 'LINSHEN.STUDIO 摄影作品 · 穹顶 42' },
     { src: '/images/dome/dome-43.webp', alt: 'LINSHEN.STUDIO 摄影作品 · 穹顶 43' },
+    { src: '/images/dome/dome-44.webp', alt: '美妆特写：影棚柔光下的女性面部，粉色腮红与光泽唇妆' },
+    { src: '/images/dome/dome-45.webp', alt: '时尚街拍：纽约街头全黑穿搭的女性，双手叉腰回望镜头' },
   ],
   items: [
     {

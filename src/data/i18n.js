@@ -189,6 +189,8 @@ const enWorks = {
     { src: '/images/dome/dome-41.webp', alt: 'LINSHEN.STUDIO photography · dome 41' },
     { src: '/images/dome/dome-42.webp', alt: 'LINSHEN.STUDIO photography · dome 42' },
     { src: '/images/dome/dome-43.webp', alt: 'LINSHEN.STUDIO photography · dome 43' },
+    { src: '/images/dome/dome-44.webp', alt: 'Beauty close-up: a woman lit by soft studio light, pink blush and glossy lips' },
+    { src: '/images/dome/dome-45.webp', alt: 'Street style: a woman in all black on a New York street, hands on hips' },
   ],
   items: [
     { ...zhWorks.items[0], title: 'A Ceremony in the Woods', category: 'Documentary wedding', place: 'Hangzhou · Qiandao Lake', note: 'Full-day coverage · natural light · no flash', alt: 'Selected work 01 · LINSHEN.STUDIO photography' },
